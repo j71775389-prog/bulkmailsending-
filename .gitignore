@@ -1,0 +1,6 @@
+# Ignore credentials and secrets
+credentials/
+client_secrets.json
+.env
+__pycache__/
+*.pyc
